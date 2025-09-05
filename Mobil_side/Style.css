@@ -1,0 +1,114 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/***************text********************/
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: solid 2px rgb(255, 101, 209);
+  display: block;
+  margin-bottom: 30%;
+}
+main {
+  padding: 15px;
+}
+
+.computere_i_hjemmet {
+  margin-top: 15%;
+}
+
+/****************fonts*************/
+p {
+  font-size: 1rem;
+  font-family: Fira Sans Condensed;
+  padding-bottom: 15%;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  orphans: 2;
+  widows: 2;
+  text-wrap: balance; /*****orphan*******/
+}
+
+@font-face {
+  font-family: "fira_sans_condensedbold";
+  src: url("fonts/firasanscondensed-bold-webfont.woff2") format("woff2"),
+    url("fonts/firasanscondensed-bold-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+h1 {
+  font-family: "fira_sans_condensedbold";
+  text-shadow: 5px 5px 10px rgb(255, 101, 209);
+  padding-top: 10%;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  color: rgb(255, 101, 209);
+}
+h2 {
+  font-family: "fira_sans_condensedbold";
+  color: rgb(255, 101, 209);
+  text-shadow: 5px 5px 10px rgb(255, 101, 209);
+  padding: 0%;
+  overflow-wrap: break-word;
+}
+
+h3 {
+  font-family: "fira_sans_condensedbold";
+  color: rgb(255, 101, 209);
+  text-shadow: 5px 5px 10px rgb(255, 101, 209);
+}
+
+/****************header*************/
+header {
+  border: 2px solid rgb(255, 101, 209);
+  margin-top: 2%;
+  margin-right: 2%;
+  margin-left: 2%;
+}
+
+ul {
+  list-style-type: none;
+}
+
+/***********Liste i index***********/
+dl {
+  font-size: 1rem;
+  font-family: Fira Sans Condensed;
+  border: 2px solid rgb(255, 101, 209);
+  margin-bottom: 15%;
+  margin-top: 2%;
+  margin-right: 2%;
+}
+
+dt {
+  text-decoration: underline;
+}
+
+/**********footer**********/
+footer {
+  font-size: 1rem;
+  font-family: Fira Sans Condensed;
+  color: rgb(255, 101, 209);
+  text-shadow: 5px 5px 10px rgb(255, 101, 209);
+  border-top: 2px solid rgb(255, 101, 209);
+  margin-bottom: 10%;
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+/**************andet************/
+h1 {
+  word-break: normal;
+  overflow-wrap: normal;
+  white-space: normal;
+}
+
+dd {
+  margin-bottom: 5%;
+}
